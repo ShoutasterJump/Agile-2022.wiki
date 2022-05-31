@@ -21,6 +21,9 @@ This is out Wiki page, which acts as a quick way to get to all of the documentat
  * Persona 2: [here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/PERSONA%20TEMPLATE%20JLM.docx)
  * Persona 3: [here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/PERSONA%20TEMPLATE%20RDJ.docx)
 
+## Persona Reviews:
+ * Persona Reviews: [here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/Persona%20Reviews.docx)
+
 ## Resource Requirements List:
  * Resource Requirements: [here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/resource_needs.docx)
 
