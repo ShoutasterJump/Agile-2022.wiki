@@ -33,5 +33,3 @@ This is out Wiki page, which acts as a quick way to get to all of the documentat
 
 ## User Acceptance Test:
  * User Acceptance Test: [here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/User%20Acceptance%20Test%20-%20Timups.xlsx)
-
-
