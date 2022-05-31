@@ -7,7 +7,7 @@ This is out Wiki page, which acts as a quick way to get to all of the documentat
  * Jordyn Hanekom
 
 ## Gantt Chart:
-Gantt Chart:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/Agile%20Pratical%20Project%20-%20Gantt%20Chart.xlsx)
+ * Gantt Chart:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/Agile%20Pratical%20Project%20-%20Gantt%20Chart.xlsx)
 
 ## Group Meeting Reports:
  * Group Meeting Report 1:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/Group%20Meeting%20Report%20Iteration%201.docx)
@@ -15,25 +15,23 @@ Gantt Chart:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assign
  * Group Meeting Report 3:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/Group%20Meeting%20Report%20Iteration%203.docx)
 
 ## Integration:
-Github Page:[here](https://shoutasterjump.github.io/Agile-2022/)
+ * Github Page:[here](https://shoutasterjump.github.io/Agile-2022/)
 
 ## Personas:
-Persona 1:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/PERSONA%20TEMPLATE%20BC.docx)
-
-Persona 2:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/PERSONA%20TEMPLATE%20JLM.docx)
-
-Persona 3:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/PERSONA%20TEMPLATE%20RDJ.docx)
+ * Persona 1:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/PERSONA%20TEMPLATE%20BC.docx)
+ * Persona 2:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/PERSONA%20TEMPLATE%20JLM.docx)
+ * Persona 3:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/PERSONA%20TEMPLATE%20RDJ.docx)
 
 ## Resource Requirements List:
-Resource Requirements:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/resource_needs.docx)
+ * Resource Requirements:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/resource_needs.docx)
 
 ## Risk Register:
-Risk Register:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/risk_register.docx)
+ * Risk Register:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/risk_register.docx)
 
 ## Stakeholder Register:
-Stakeholder Register:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/Stakeholder-Registry.docx)
+ * Stakeholder Register:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/Stakeholder-Registry.docx)
 
 ## User Acceptance Test:
-user Acceptance Test:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/User%20Acceptance%20Test%20-%20Timups.xlsx)
+ * User Acceptance Test:[here](https://github.com/ShoutasterJump/Agile-2022/blob/main/Assignment%20Files/User%20Acceptance%20Test%20-%20Timups.xlsx)
 
 
